@@ -1,0 +1,20 @@
+body{margin:0;font:14px system-ui,sans-serif;background:#e6e8e5;color:#1b1d1c}
+.shell{display:grid;grid-template-columns:56px 200px 1fr;gap:14px;height:100vh;padding:14px;box-sizing:border-box}
+.rail,.side,.panel,button,input,select{background:#eceeeb;border:1px solid #f7f8f6;box-shadow:4px 4px 10px #c9ccc7,-4px -4px 10px #fff}
+.rail,.side{border-radius:24px;padding:10px 8px;display:flex;flex-direction:column;gap:10px}
+.rail{align-self:center}.side button{text-align:left;box-shadow:none;background:transparent;border-color:transparent}
+button,input,select{font:inherit;color:inherit;border-radius:10px;padding:7px 12px}.rail button{padding:6px}button{cursor:pointer}button:disabled{opacity:.4;cursor:default}
+.side button.on,.rail button.on{box-shadow:inset 2px 2px 6px #c9ccc7,inset -2px -2px 6px #fff}
+main{overflow:auto;display:flex;flex-direction:column;gap:14px;padding:4px 12px 4px 4px;min-width:0}main>*{flex-shrink:0}
+h1{font-size:30px;font-weight:500;margin:0}.search{align-self:center;width:min(320px,100%)}
+.row,.pager{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.grow{flex:1}
+.panel{border-radius:14px;padding:14px;min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:4px}
+strong{display:block;font-size:28px;margin:6px 0}small{display:block;opacity:.65}.muted{opacity:.6;font-size:12px}
+.tr{display:grid;grid-template-columns:2.5fr 1.2fr 1fr 1fr 110px;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid #d5d8d3}
+.th{font-size:12px;opacity:.7}.tr span{min-width:0;overflow-wrap:anywhere}progress,video{width:100%}.pager{justify-content:flex-end;margin-top:10px}.pager .muted{margin-right:auto}
+.office{position:relative;height:65vh;border-radius:18px;overflow:hidden}.office.off{position:absolute;left:-9999px;width:900px;visibility:hidden}
+.views{position:absolute;bottom:10px;left:10px;z-index:3}
+.badge,.bubble{display:block;white-space:nowrap;color:#fff;font-weight:600;border:2px solid #fff;border-radius:8px;padding:3px 8px;box-shadow:none}
+.badge small{opacity:1;font-weight:400}.bubble{background:#fff;color:#17283b;pointer-events:none}
+@media(max-width:800px){.shell{grid-template-columns:56px 1fr;padding:8px}.side{display:none}}

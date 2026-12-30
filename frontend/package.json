@@ -1,0 +1,4 @@
+{"name":"virtual-office","private":true,"type":"module",
+"scripts":{"dev":"vite","build":"tsc --noEmit && vite build"},
+"dependencies":{"@react-three/drei":"^9","@react-three/fiber":"^8","react":"^18","react-dom":"^18","three":"^0.169.0","zustand":"^5"},
+"devDependencies":{"@types/react":"^18","@types/react-dom":"^18","@types/three":"^0.169.0","typescript":"^5","vite":"^6"}}
